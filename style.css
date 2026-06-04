@@ -1,0 +1,58 @@
+body {
+    min-height: 2000px;
+}
+.nav-custom {
+    background-color: hotpink;
+}
+.jumbotron {
+    padding: 5rem 1rem;
+    background-color: rgb(250, 209, 229);
+ }
+
+ section {
+    padding-top: 5rem;
+ }
+
+
+/* Mengatur warna teks menu agar bertransisi mulus saat disentuh kursor */
+.navbar-nav .nav-link {
+    transition: color 0.3s ease;
+}
+
+/* Efek ketika menu didekati kursor (Hover) */
+.navbar-nav .nav-link:hover {
+    color: #ffffff !important; 
+}
+
+
+.jumbotron {
+    padding-top: 8rem; /* Memberi ruang di atas foto agar tidak tertutup menu */
+    padding-bottom: 5rem;
+    background-color: rgb(250, 209, 229); 
+}
+/* Efek animasi pada Kartu Produk */
+.custom-card-animate {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card-animate:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(255, 105, 180, 0.3) !important;
+}
+
+.custom-card-animate:active {
+  transform: scale(0.98);
+}
+
+/* Animasi Zoom In untuk Modal Bootstrap */
+.modal.fade .modal-dialog {
+  transform: scale(0.8);
+  transition: transform 0.3s ease-out;
+}
+.modal.show .modal-dialog {
+  transform: scale(1);
+}
+ 
+html {
+  scroll-behavior: smooth;
+}
